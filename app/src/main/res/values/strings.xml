@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">bridge</string>
+    <string name="accessibility_service_label">bridge — Управление с ПК</string>
+    <string name="accessibility_service_description">Разрешает подключённому ПК получать содержимое экрана, нажимать, выполнять свайпы и вводить текст через MCP.</string>
+</resources>

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "bridge": {
+      "command": "python",
+      "args": ["C:/bridge/pc-bridge/mcp_server.py"]
+    }
+  }
+}
